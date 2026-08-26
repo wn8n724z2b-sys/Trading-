@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#060a13">
+<title>آکادمی استاد شعیب | دوره ششم VIP فارکس</title>
+<meta name="description" content="آکادمی استاد شعیب؛ آموزش حرفه‌ای فارکس، تحلیل تکنیکال، پرایس اکشن، مدیریت سرمایه و روانشناسی معامله‌گری. ثبت‌نام دوره ششم آغاز شد.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+<!-- ═══════════ CSS (در CodePen: بخش CSS) ═══════════ -->
+<style>
+:root{
+  --bg0:#060a13; --bg1:#0a1120;
+  --card:#0c1424; --card2:#111c31;
+  --line:rgba(127,168,255,.13); --line2:rgba(127,168,255,.32);
+  --blue:#5b8def; --blue2:#7fa8ff; --blue3:#bcd3ff;
+  --ink:#eef4ff; --mut:#93a5c4; --dim:#5f7090;
+  --up:#57d19c; --down:#e0708a;
+  --grad:linear-gradient(135deg,#8ab4ff 0%,#5b8def 55%,#3d6cd6 100%);
+  --r-lg:24px; --r-md:16px; --r-sm:12px;
+  --ff:'Vazirmatn',ui-sans-serif,system-ui; --fe:'Space Grotesk',ui-sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{font-family:var(--ff);background:var(--bg0);color:var(--ink);line-height:1.7;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;background:
+  linear-gradient(rgba(127,168,255,.045) 1px,transparent 1px) 0 0/100% 56px,
+  linear-gradient(90deg,rgba(127,168,255,.045) 1px,transparent 1px) 0 0/56px 100%;
+  -webkit-mask:radial-gradient(90% 70% at 50% 0%,#000 0%,transparent 75%);
+  mask:radial-gradient(90% 70% at 50% 0%,#000 0%,transparent 75%)}
+::selection{background:rgba(91,141,239,.4)}
+::-webkit-scrollbar{width:9px}::-webkit-scrollbar-thumb{background:var(--card2);border-radius:9px}
+:focus-visible{outline:2px solid var(--blue2);outline-offset:3px;border-radius:6px}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.en{font-family:var(--fe);letter-spacing:.08em}
+.wrap{width:min(1280px,92%);margin-inline:auto}
+.wrap-sm{max-width:880px}
+.sec{padding:clamp(64px,9vw,132px) 0;position:relative}
+.sec.alt{background:var(--bg1)}
+h1,h2,h3{line-height:1.45}
+h2{font-size:clamp(26px,3.6vw,44px);font-weight:800}
+.s-label{color:var(--blue2);font-size:12px;font-weight:700;text-transform:uppercase;margin-bottom:14px}
+.shead{margin-bottom:clamp(36px,5vw,64px)}
+.grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}.d5{transition-delay:.4s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 30px;border-radius:14px;font-family:var(--ff);font-weight:700;font-size:15px;border:1px solid transparent;cursor:pointer;position:relative;overflow:hidden;transition:transform .3s,box-shadow .3s,background .3s}
+.btn-primary{background:var(--grad);color:#fff;box-shadow:0 12px 32px rgba(70,120,235,.28)}
+.btn-primary::after{content:"";position:absolute;top:0;bottom:0;width:40%;right:-60%;background:linear-gradient(105deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(20deg);transition:right .6s}
+.btn-primary:hover{transform:translateY(-2px) scale(1.02);box-shadow:0 18px 44px rgba(70,120,235,.42)}
+.btn-primary:hover::after{right:120%}
+.btn-ghost{background:rgba(127,168,255,.07);border-color:var(--line2);color:var(--ink)}
+.btn-ghost:hover{background:rgba(127,168,255,.14);transform:translateY(-2px)}
+.btn-sm{padding:10px 20px;font-size:13px;border-radius:12px}
+.btn-lg{padding:17px 42px;font-size:17px;border-radius:16px}
+#preloader{position:fixed;inset:0;z-index:1000;background:var(--bg0);display:flex;flex-direction:column;gap:22px;align-items:center;justify-content:center;transition:opacity .6s,visibility .6s}
+#preloader.hide{opacity:0;visibility:hidden}
+.pre-logo{display:flex;flex-direction:column;align-items:center;gap:4px}
+.pre-logo span:first-child{font-size:26px;font-weight:700;letter-spacing:.3em;color:var(--ink)}
+.pre-sub{font-size:11px;letter-spacing:.5em;color:var(--blue2)}
+.pre-line{width:180px;height:2px;background:var(--card2);border-radius:2px;overflow:hidden}
+.pre-line i{display:block;height:100%;width:40%;background:var(--grad);animation:pre 1.1s ease-in-out infinite}
+@keyframes pre{0%{transform:translateX(140%)}100%{transform:translateX(-340%)}}
+#bg-fx{position:fixed;inset:0;z-index:-1;pointer-events:none}
+.glow-top{position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(60% 42% at 50% 0%,rgba(91,141,239,.16),transparent 70%)}
+#cg{position:fixed;width:520px;height:520px;border-radius:50%;z-index:0;pointer-events:none;background:radial-gradient(circle,rgba(91,141,239,.10),transparent 62%);transform:translate(-50%,-50%);display:none}
+@media(hover:hover){#cg{display:block}}
+#navbar{position:fixed;inset-inline:0;top:0;z-index:100;padding:18px 0;transition:.35s}
+#navbar.scrolled{background:rgba(6,10,19,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding:10px 0}
+.nav-in{display:flex;align-items:center;gap:28px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo-mark{width:40px;height:40px;border-radius:12px;background:var(--grad);display:grid;place-items:center;font-weight:700;font-size:18px;color:#fff;box-shadow:0 8px 22px rgba(70,120,235,.35)}
+.logo-txt{display:flex;flex-direction:column;font-weight:800;font-size:15px;line-height:1.4}
+.logo-en{font-size:8.5px;letter-spacing:.32em;color:var(--blue2)}
+.nav-links{display:flex;gap:26px;margin-inline:auto;font-size:14px;font-weight:500;color:var(--mut)}
+.nav-links a{position:relative;transition:color .3s}
+.nav-links a::after{content:"";position:absolute;bottom:-6px;right:0;width:0;height:2px;background:var(--grad);border-radius:2px;transition:width .3s}
+.nav-links a:hover{color:var(--ink)}.nav-links a:hover::after{width:100%}
+.nav-cta{display:flex;align-items:center;gap:12px;margin-inline-start:auto}
+.burger{display:none;width:42px;height:42px;border-radius:12px;border:1px solid var(--line2);background:rgba(127,168,255,.06);cursor:pointer;flex-direction:column;gap:5px;align-items:center;justify-content:center}
+.burger span{width:18px;height:2px;background:var(--ink);border-radius:2px;transition:.3s}
+body.menu-open .burger span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+body.menu-open .burger span:nth-child(2){opacity:0}
+body.menu-open .burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.hero{min-height:100svh;display:flex;align-items:center;padding:130px 0 90px;position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1fr;gap:56px;align-items:center}
+.hero-label{color:var(--blue2);font-size:12px;font-weight:700;letter-spacing:.4em;margin-bottom:18px}
+.badge{display:inline-flex;align-items:center;gap:9px;padding:8px 16px;border-radius:999px;border:1px solid var(--line2);background:rgba(127,168,255,.08);font-size:13px;font-weight:600;color:var(--blue3);margin-bottom:22px}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--blue2);animation:pulse 2.2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(127,168,255,.5)}70%{box-shadow:0 0 0 9px rgba(127,168,255,0)}100%{box-shadow:0 0 0 0 rgba(127,168,255,0)}}
+.hero h1{font-size:clamp(40px,5.4vw,76px);font-weight:900;line-height:1.4;margin-bottom:14px}
+.hero-sub{font-size:clamp(17px,2vw,22px);font-weight:600;color:var(--blue3);margin-bottom:14px;line-height:1.7}
+.hero-desc{color:var(--mut);max-width:52ch;margin-bottom:34px}
+.hero-cta{display:flex;gap:16px;flex-wrap:wrap}
+.hero-media{position:relative;max-width:560px;margin-inline:auto;width:100%}
+#chart{position:absolute;inset:-8% -14%;width:128%;height:116%;opacity:.4;z-index:0;pointer-events:none}
+.portrait{position:relative;z-index:1;aspect-ratio:4/5;border-radius:26px;overflow:hidden;border:1px solid var(--line2);
+  box-shadow:0 0 90px rgba(91,141,239,.22),0 34px 70px rgba(2,6,16,.6)}
+.portrait::before{content:"";position:absolute;inset:0;background:radial-gradient(80% 55% at 50% 100%,rgba(91,141,239,.22),transparent 65%);z-index:2;pointer-events:none}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:50% 18%;transform:scale(1.02);transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.portrait:hover img{transform:scale(1.05)}
+.media-card{position:absolute;z-index:3;bottom:22px;right:22px;background:rgba(10,17,32,.72);backdrop-filter:blur(10px);border:1px solid var(--line2);border-radius:14px;padding:10px 18px;font-weight:800;font-size:14px;display:flex;flex-direction:column;line-height:1.5}
+.media-card span{font-size:11px;font-weight:500;color:var(--mut)}
+.chip{position:absolute;z-index:3;background:rgba(12,20,36,.8);backdrop-filter:blur(8px);border:1px solid var(--line2);border-radius:12px;padding:8px 14px;font-size:12px;font-weight:700;display:flex;gap:8px;animation:float 6s ease-in-out infinite}
+.chip .up{color:var(--up)}
+.c1{top:8%;left:-4%}.c2{top:38%;right:-6%;animation-delay:1.4s}.c3{bottom:16%;left:-7%;animation-delay:2.6s}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+.hero-fade{position:absolute;inset-inline:0;bottom:0;height:140px;background:linear-gradient(transparent,var(--bg0));pointer-events:none}
+.trust{border-block:1px solid var(--line);background:rgba(12,20,36,.5)}
+.trust-grid{display:grid;grid-template-columns:repeat(4,1fr)}
+.t-item{display:flex;flex-direction:column;align-items:center;gap:4px;padding:34px 10px;border-inline-start:1px solid var(--line)}
+.t-item:first-child{border-inline-start:0}
+.t-num{font-size:clamp(28px,3.4vw,42px);font-weight:900;color:var(--blue2)}
+.t-lbl{color:var(--mut);font-size:14px}
+.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(40px,6vw,90px);align-items:center}
+.about-media{position:relative;max-width:460px}
+.frame{position:absolute;inset:0;transform:translate(18px,18px);border:1px solid var(--line2);border-radius:26px;z-index:0}
+.about-media .portrait{z-index:1;aspect-ratio:1/1.08}
+.exp-card{position:absolute;z-index:3;top:20px;right:-16px;background:var(--grad);color:#fff;font-weight:800;font-size:13px;padding:10px 18px;border-radius:12px;box-shadow:0 12px 30px rgba(70,120,235,.4)}
+.about-body h3{color:var(--blue2);font-size:20px;margin:18px 0 10px}
+.about-body p{color:var(--mut)}
+.feat{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.feat li{display:flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 16px;font-size:13.5px;font-weight:600;transition:.3s}
+.feat li:hover{border-color:var(--line2);transform:translateY(-3px)}
+.feat i{color:var(--blue2);font-style:normal;font-weight:900}
+.tl{position:relative;padding-inline-start:40px;max-width:640px}
+.tl::before{content:"";position:absolute;inset-block:6px;inset-inline-start:11px;width:2px;background:linear-gradient(180deg,var(--blue),var(--line2),transparent)}
+.tl-item{position:relative;padding-bottom:34px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.tl-item::before{content:"";position:absolute;inset-inline-start:-36px;top:8px;width:14px;height:14px;border-radius:50%;background:var(--card2);border:2px solid var(--blue)}
+.tl-item.done::before{background:var(--blue)}
+.tl-item.now::before{background:var(--blue2);animation:pulse 2s infinite}
+.tl-item b{font-size:17px;font-weight:800}
+.tl-item.now b{color:var(--blue2)}
+.st{font-size:12px;font-weight:700;padding:5px 12px;border-radius:999px}
+.st.ok{background:rgba(87,209,156,.1);color:var(--up);border:1px solid rgba(87,209,156,.3)}
+.st.live{background:rgba(91,141,239,.12);color:var(--blue2);border:1px solid var(--line2)}
+.bento{display:grid;gap:20px;grid-template-columns:repeat(4,1fr)}
+.b-card{background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:var(--r-lg);padding:30px;display:flex;flex-direction:column;gap:8px;position:relative;overflow:hidden;transition:transform .4s,border-color .4s,box-shadow .4s}
+.b-card:hover{transform:translateY(-6px);border-color:var(--line2);box-shadow:0 24px 50px rgba(2,6,16,.5)}
+.b-a{grid-column:span 2;grid-row:span 2;justify-content:center}
+.b-b{grid-column:span 2}.b-c{grid-column:span 1}.b-d{grid-column:span 1}.b-e{grid-column:1/-1;flex-direction:row;align-items:center;gap:20px;flex-wrap:wrap}
+.b-lbl{color:var(--mut);font-size:13px;font-weight:600}
+.b-big{font-size:clamp(34px,4vw,56px);font-weight:900;color:var(--blue2);line-height:1.3}
+.b-big.sm{font-size:clamp(20px,2vw,26px)}
+.b-sub{color:var(--mut);font-size:14px}
+.spark{width:100%;max-width:260px;height:44px;margin-top:14px;fill:none;stroke:var(--blue);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:300;stroke-dashoffset:300;transition:stroke-dashoffset 1.4s ease .2s}
+.b-card:hover .spark,.acc.open .spark{stroke-dashoffset:0}
+.acc{background:var(--card);border:1px solid var(--line);border-radius:var(--r-md);margin-bottom:12px;overflow:hidden;transition:border-color .3s}
+.acc.open{border-color:var(--line2)}
+.acc-h{width:100%;display:flex;align-items:center;gap:16px;padding:20px 24px;background:none;border:0;color:var(--ink);font-family:var(--ff);font-size:15.5px;font-weight:700;cursor:pointer;text-align:right}
+.acc-n{color:var(--blue2);font-size:12px;font-weight:700;min-width:26px}
+.acc-x{margin-inline-start:auto;position:relative;width:14px;height:14px;flex-shrink:0}
+.acc-x::before,.acc-x::after{content:"";position:absolute;background:var(--blue2);border-radius:2px;transition:.35s}
+.acc-x::before{top:6px;right:0;width:14px;height:2px}
+.acc-x::after{top:0;right:6px;width:2px;height:14px}
+.acc.open .acc-x::after{transform:rotate(90deg);opacity:0}
+.acc.open .acc-x::before{transform:rotate(180deg)}
+.acc-panel{display:grid;grid-template-rows:0fr;transition:grid-template-rows .5s cubic-bezier(.2,.7,.2,1)}
+.acc.open .acc-panel{grid-template-rows:1fr}
+.acc-inner{overflow:hidden;min-height:0;padding:0 24px}
+.acc.open .acc-inner{padding-bottom:22px}
+.acc-inner p{color:var(--mut);font-size:14px}
+.acc-inner .spark{margin-top:12px;max-width:200px;height:36px}
+.jrn{position:relative;padding-inline-start:40px}
+.jrn::before{content:"";position:absolute;inset-block:6px;inset-inline-start:11px;width:2px;background:var(--card2)}
+.jrn::after{content:"";position:absolute;inset-block:6px;inset-inline-start:11px;width:2px;background:var(--grad);transform-origin:top;transform:scaleY(var(--p,0));transition:transform .2s linear}
+.jrn-item{position:relative;padding-bottom:38px}
+.jrn-item::before{content:"";position:absolute;inset-inline-start:-35px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--bg0);border:2px solid var(--blue)}
+.jrn-n{color:var(--blue2);font-size:12px;font-weight:700;letter-spacing:.2em}
+.jrn-item b{display:block;font-size:17px;font-weight:800;margin:4px 0}
+.jrn-item p{color:var(--mut);font-size:14px}
+.vip-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.v-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r-md);padding:28px 22px;display:flex;flex-direction:column;gap:14px;align-items:flex-start;transition:.35s}
+.v-card:hover{transform:translateY(-6px);border-color:var(--line2);background:var(--card2)}
+.v-card i{width:46px;height:46px;border-radius:14px;background:rgba(91,141,239,.12);border:1px solid var(--line2);display:grid;place-items:center;transition:.35s}
+.v-card i svg{width:21px;height:21px;fill:none;stroke:var(--blue2);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:.35s}
+.v-card:hover i{background:var(--grad);border-color:transparent}
+.v-card:hover i svg{stroke:#fff;transform:scale(1.1)}
+.v-card b{font-size:15px;font-weight:700}
+.mid-cta{background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--line2);border-radius:32px;padding:clamp(48px,7vw,90px) 24px;text-align:center;position:relative;overflow:hidden}
+.mid-cta::before{content:"";position:absolute;inset:0;background:radial-gradient(50% 60% at 50% 0%,rgba(91,141,239,.18),transparent 70%)}
+.mid-cta h2{font-size:clamp(26px,4vw,48px);font-weight:900;margin-bottom:14px;position:relative}
+.mid-cta p{color:var(--mut);margin-bottom:34px;position:relative}
+.mid-cta .btn{position:relative}
+.reg-box{display:flex;flex-direction:column;align-items:center;text-align:center;gap:30px}
+.cd{display:flex;gap:14px;direction:ltr;flex-wrap:wrap;justify-content:center}
+.cd-box{background:var(--card);border:1px solid var(--line2);border-radius:var(--r-md);min-width:96px;padding:20px 10px;display:flex;flex-direction:column;gap:4px;box-shadow:0 16px 40px rgba(2,6,16,.45)}
+.cd-box b{font-size:clamp(28px,4vw,44px);font-weight:900;color:var(--blue2);font-variant-numeric:tabular-nums}
+.cd-box span{color:var(--mut);font-size:12.5px}
+.reg-note{color:var(--dim);font-size:13px;margin-top:14px}
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.c-card{background:var(--card);border:1px solid var(--line);border-radius:var(--r-lg);padding:38px 24px;display:flex;flex-direction:column;align-items:center;gap:10px;transition:.35s;position:relative;overflow:hidden}
+.c-card::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 50% at 50% 0%,rgba(91,141,239,.14),transparent 70%);opacity:0;transition:.4s}
+.c-card:hover{transform:translateY(-8px);border-color:var(--line2)}
+.c-card:hover::before{opacity:1}
+.c-card i{width:56px;height:56px;border-radius:18px;background:rgba(91,141,239,.12);border:1px solid var(--line2);display:grid;place-items:center;margin-bottom:8px}
+.c-card i svg{width:24px;height:24px;fill:none;stroke:var(--blue2);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.c-card b{font-size:17px;font-weight:800}
+.c-card span{color:var(--mut);font-size:13px}
+footer{border-top:1px solid var(--line);padding:56px 0 34px;background:var(--bg0)}
+.foot-in{display:flex;flex-direction:column;align-items:center;gap:26px;text-align:center}
+.foot-logo{font-weight:700;letter-spacing:.3em;font-size:18px}
+.foot-sub{display:block;letter-spacing:.5em;font-size:10px;color:var(--blue2);margin-top:4px}
+.foot-brand p{color:var(--mut);font-size:13.5px;margin-top:10px}
+.foot-links{display:flex;gap:22px;flex-wrap:wrap;justify-content:center;font-size:13.5px;color:var(--mut)}
+.foot-links a:hover{color:var(--ink)}
+.copy{color:var(--dim);font-size:12px;letter-spacing:.1em}
+.fab-wrap{position:fixed;bottom:22px;left:22px;z-index:90;display:flex;flex-direction:column;align-items:center;gap:12px}
+.fab-menu{display:flex;flex-direction:column;gap:10px;opacity:0;transform:translateY(14px) scale(.9);pointer-events:none;transition:.35s cubic-bezier(.2,.7,.2,1)}
+.fab-wrap.open .fab-menu{opacity:1;transform:none;pointer-events:auto}
+.fab-menu a{width:46px;height:46px;border-radius:14px;background:var(--card2);border:1px solid var(--line2);display:grid;place-items:center;transition:.3s}
+.fab-menu a:hover{background:var(--grad)}
+.fab-menu svg{width:19px;height:19px;fill:none;stroke:var(--blue2);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.fab-menu a:hover svg{stroke:#fff}
+#fab{width:56px;height:56px;border-radius:18px;background:var(--grad);border:0;cursor:pointer;position:relative;box-shadow:0 14px 34px rgba(70,120,235,.4);transition:transform .3s}
+#fab:hover{transform:scale(1.06)}
+#fab span{position:absolute;top:50%;left:50%;background:#fff;border-radius:2px;transition:.35s}
+#fab span:first-child{width:20px;height:2px;transform:translate(-50%,-50%)}
+#fab span:last-child{width:2px;height:20px;transform:translate(-50%,-50%)}
+.fab-wrap.open #fab span:first-child{transform:translate(-50%,-50%) rotate(45deg)}
+.fab-wrap.open #fab span:last-child{transform:translate(-50%,-50%) rotate(90deg)}
+@media(min-width:1024px){
+  .hero-grid{grid-template-columns:.95fr 1.05fr}
+  .hero-content{grid-column:2;grid-row:1;text-align:right}
+  .hero-media{grid-column:1;grid-row:1}
+}
+@media(max-width:1023px){
+  .nav-links{position:fixed;inset:0;top:0;padding:110px 8% 40px;background:rgba(6,10,19,.96);backdrop-filter:blur(18px);flex-direction:column;gap:26px;font-size:17px;opacity:0;transform:translateY(-14px);pointer-events:none;transition:.4s}
+  body.menu-open .nav-links{opacity:1;transform:none;pointer-events:auto}
+  .burger{display:flex}
+  .about-grid{grid-template-columns:1fr}
+  .about-media{margin-inline:auto}
+  .bento{grid-template-columns:repeat(2,1fr)}
+  .b-a{grid-column:span 2}
+  .vip-grid{grid-template-columns:repeat(2,1fr)}
+  .contact-grid{grid-template-columns:1fr;max-width:480px;margin-inline:auto}
+}
+@media(max-width:640px){
+  .trust-grid{grid-template-columns:repeat(2,1fr)}
+  .t-item:nth-child(3){border-inline-start:0}
+  .t-item{border-top:1px solid var(--line)}
+  .t-item:nth-child(-n+2){border-top:0}
+  .bento{grid-template-columns:1fr}
+  .b-a,.b-b{grid-column:span 1}
+  .vip-grid{grid-template-columns:1fr}
+  .hero{padding-top:110px}
+  .c1{left:0}.c2{right:0}.c3{left:0}
+  .exp-card{right:0}
+  .nav-cta .btn{display:none}
+  .cd-box{min-width:76px;padding:14px 6px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<div id="preloader" aria-hidden="true">
+  <div class="pre-logo"><span class="en">SHOAIB FX</span><span class="en pre-sub">ELITE ACADEMY</span></div>
+  <div class="pre-line"><i></i></div>
+</div>
+
+<canvas id="bg-fx" aria-hidden="true"></canvas>
+<div class="glow-top" aria-hidden="true"></div>
+<div id="cg" aria-hidden="true"></div>
+
+<header id="navbar">
+  <div class="wrap nav-in">
+    <a href="#home" class="logo">
+      <span class="logo-mark en">S</span>
+      <span class="logo-txt">آکادمی استاد شعیب<span class="en logo-en">SHOAIB FX ELITE ACADEMY</span></span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="منوی اصلی">
+      <a href="#home">خانه</a><a href="#course">دوره ششم</a><a href="#about">درباره استاد</a>
+      <a href="#curriculum">سرفصل‌ها</a><a href="#vip">مزایا</a><a href="#faq">سوالات</a><a href="#contact">تماس</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="#register" class="btn btn-primary btn-sm">ثبت‌نام دوره ششم</a>
+      <button id="burger" class="burger" aria-label="باز کردن منو" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="wrap hero-grid">
+    <div class="hero-content">
+      <p class="en hero-label rv" dir="ltr">SHOAIB FX · ELITE ACADEMY</p>
+      <span class="badge rv d1"><i></i> ثبت‌نام دوره ششم باز است</span>
+      <h1 class="rv d2">دوره ششم <span class="grad">VIP فارکس</span></h1>
+      <h2 class="hero-sub rv d3">مسیر حرفه‌ای شدن در معامله‌گری، از آموزش تا ساخت سیستم معاملاتی شخصی</h2>
+      <p class="hero-desc rv d4">پس از برگزاری موفق ۵ دوره، اکنون ثبت‌نام دوره ششم آکادمی استاد شعیب آغاز شده است.</p>
+      <div class="hero-cta rv d5">
+        <a href="#register" class="btn btn-primary">ثبت‌نام در دوره ششم</a>
+        <a href="#curriculum" class="btn btn-ghost">مشاهده سرفصل‌ها</a>
+      </div>
+    </div>
+    <div class="hero-media" id="heroMedia">
+      <canvas id="chart" aria-hidden="true"></canvas>
+      <div class="portrait rv d2">
+        <img src="assets/ostad.jpg" alt="استاد شعیب — مدرس دوره ششم VIP فارکس" fetchpriority="high">
+      </div>
+      <div class="media-card rv d4">استاد شعیب<span>بنیان‌گذار آکادمی</span></div>
+      <div class="chip c1 en rv d3" dir="ltr">EUR/USD <b class="up">+2.48%</b></div>
+      <div class="chip c2 en rv d4" dir="ltr">GOLD <b class="up">+1.84%</b></div>
+      <div class="chip c3 en rv d5" dir="ltr">BTC/USD <b class="up">+3.12%</b></div>
+    </div>
+  </div>
+  <div class="hero-fade" aria-hidden="true"></div>
+</section>
+
+<section class="trust">
+  <div class="wrap trust-grid">
+    <div class="t-item rv"><span class="t-num num" data-n="5">۰</span><span class="t-lbl">دوره موفق</span></div>
+    <div class="t-item rv d1"><span class="t-num num" data-n="16">۰</span><span class="t-lbl">جلسه تخصصی</span></div>
+    <div class="t-item rv d2"><span class="t-num num" data-n="8">۰</span><span class="t-lbl">هفته آموزش</span></div>
+    <div class="t-item rv d3"><span class="t-num">آنلاین</span><span class="t-lbl">و تعاملی</span></div>
+  </div>
+</section>
+
+<section id="about" class="sec">
+  <div class="wrap about-grid">
+    <div class="about-media rv">
+      <div class="frame" aria-hidden="true"></div>
+      <div class="portrait p2"><img loading="lazy" src="assets/ostad.jpg" alt="استاد شعیب"></div>
+      <div class="exp-card">+۵ دوره موفق</div>
+    </div>
+    <div class="about-body">
+      <p class="s-label en rv" dir="ltr">ABOUT THE MASTER</p>
+      <h2 class="rv d1">پشت این مسیر، یک تجربه واقعی ایستاده است.</h2>
+      <h3 class="rv d2">استاد شعیب</h3>
+      <p class="rv d3">هدف آکادمی استاد شعیب، ارائه آموزش ساختاریافته و عملی برای معامله‌گرانی است که می‌خواهند بازار را عمیق‌تر درک کنند، سیستم معاملاتی خود را بسازند و با نظم بیشتری معامله کنند.</p>
+      <ul class="feat">
+        <li class="rv"><i>✓</i> آموزش ساختاریافته</li>
+        <li class="rv d1"><i>✓</i> تمرکز بر مهارت عملی</li>
+        <li class="rv d2"><i>✓</i> تحلیل بازار</li>
+        <li class="rv d3"><i>✓</i> مدیریت سرمایه</li>
+        <li class="rv d4"><i>✓</i> روانشناسی معامله‌گری</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="history" class="sec alt">
+  <div class="wrap">
+    <div class="shead">
+      <p class="s-label en rv" dir="ltr">TRACK RECORD</p>
+      <h2 class="rv d1">۵ دوره موفق؛ حالا دوره ششم</h2>
+    </div>
+    <div class="tl">
+      <div class="tl-item done rv"><b>دوره ۰۱</b><span class="st ok">تکمیل شد ✓</span></div>
+      <div class="tl-item done rv d1"><b>دوره ۰۲</b><span class="st ok">تکمیل شد ✓</span></div>
+      <div class="tl-item done rv d2"><b>دوره ۰۳</b><span class="st ok">تکمیل شد ✓</span></div>
+      <div class="tl-item done rv d3"><b>دوره ۰۴</b><span class="st ok">تکمیل شد ✓</span></div>
+      <div class="tl-item done rv d4"><b>دوره ۰۵</b><span class="st ok">تکمیل شد ✓</span></div>
+      <div class="tl-item now rv d5"><b>دوره ۰۶ — VIP</b><span class="st live">ثبت‌نام باز ●</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="course" class="sec">
+  <div class="wrap">
+    <div class="shead">
+      <p class="s-label en rv" dir="ltr">COURSE 06</p>
+      <h2 class="rv d1">دوره ششم؛ یک قدم جدی‌تر</h2>
+    </div>
+    <div class="bento">
+      <div class="b-card b-a rv">
+        <span class="b-lbl">مدت دوره</span>
+        <span class="b-big">۸ هفته</span>
+        <span class="b-sub">۲ ماه آموزش فشرده و پیوسته</span>
+        <svg class="spark" viewBox="0 0 120 40" aria-hidden="true"><polyline points="0,30 15,26 30,28 45,18 60,22 75,12 90,16 105,7 120,10"/></svg>
+      </div>
+      <div class="b-card b-b rv d1"><span class="b-lbl">جلسات</span><span class="b-big">۱۶ جلسه</span><span class="b-sub">تخصصی و تعاملی</span></div>
+      <div class="b-card b-c rv d2"><span class="b-lbl">نوع برگزاری</span><span class="b-big sm">آنلاین</span><span class="b-sub">و تعاملی</span></div>
+      <div class="b-card b-d rv d3"><span class="b-lbl">مخاطب</span><span class="b-big sm">معامله‌گران</span><span class="b-sub">جدی و هدفمند</span></div>
+      <div class="b-card b-e rv d4"><span class="b-lbl en" dir="ltr">FROM ANALYSIS TO SYSTEM</span><span class="b-sub">از تحلیل بازار تا ساخت سیستم معاملاتی شخصی — یک مسیر کامل.</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="curriculum" class="sec alt">
+  <div class="wrap wrap-sm">
+    <div class="shead">
+      <p class="s-label en rv" dir="ltr">CURRICULUM</p>
+      <h2 class="rv d1">چیزی که در این دوره یاد می‌گیری</h2>
+    </div>
+    <div class="acc-group" id="currAcc">
+      <div class="acc rv"><button class="acc-h" aria-expanded="false"><span class="acc-n en" dir="ltr">01</span>تحلیل پیشرفته تکنیکال و Price Action<span class="acc-x"></span></button>
+        <div class="acc-panel"><div class="acc-inner"><p>خواندن عمیق ساختار قیمت و تصمیم‌گیری بر اساس داده واقعی بازار، نه حدس.</p><svg class="spark" viewBox="0 0 120 40"><polyline points="0,28 15,24 30,26 45,16 60,20 75,10 90,14 105,6 120,10"/></svg></div></div></div>
+      <div class="acc rv"><button class="acc-h" aria-expanded="false"><span class="acc-n en" dir="ltr">02</span>Market Structure<span class="acc-x"></span></button>
+        <div class="acc-panel"><div class="acc-inner"><p>تشخیص روند، نقاط شکست و ادامه حرکت با دقت حرفه‌ای.</p><svg class="spark" viewBox="0 0 120 40"><polyline points="0,30 20,22 40,26 60,14 80,18 100,8 120,12"/></svg></div></div></div>
+      <div class="acc rv"><button class="acc-h" aria-expanded="false"><span class="acc-n en" dir="ltr">03</span>Wyckoff و Smart Money<span class="acc-x"></span></button>
+        <div class="acc-panel"><div class="acc-inner"><p>ردیابی پول هوشمند و ورود هم‌زمان با بازیگران بزرگ بازار.</p><svg class="spark" viewBox="0 0 120 40"><polyline points="0,26 20,28 40,20 60,24 80,12 100,16 120,6"/></svg></div></div></div>
+      <div class="acc rv"><button class="acc-h" aria-expanded="false"><span class="acc-n en" dir="ltr">04</span>مدیریت سرمایه<span class="acc-x"></span></button>
+        <div class="acc-panel"><div class="acc-inner"><p>حفظ سرمایه، کنترل ریسک و بقای بلندمدت در بازار.</p><svg class="spark" viewBox="0 0 120 40"><polyline points="0,32 20,28 40,24 60,20 80,16 100,12 120,8"/></svg></div></div></div>
+      <div class="acc rv"><button class="acc-h" aria-expanded="false"><span class="acc-n en" dir="ltr">05</span>کنترل احساسات<span class="acc-x"></span></button>
+        <div class="acc-panel"><div class="acc-inner"><p>معامله منطقی در فشار بازار؛ بدون ترس و طمع.</p><svg class="spark" viewBox="0 0 120 40"><polyline points="0,20 20,28 40,12 60,26 80,10 100,20 120,12"/></svg></div></div></div>
+      <div class="acc rv"><button class="acc-h" aria-expanded="false"><span class="acc-n en" dir="ltr">06</span>Scalping<span class="acc-x"></span></button>
+        <div class="acc-panel"><div class="acc-inner"><p>گرفتن حرکت‌های کوتاه و سریع با مدیریت ریسک دقیق.</p><svg class="spark" viewBox="0 0 120 40"><polyline points="0,24 10,18 20,26 30,12 40,22 50,8 60,18 70,6 80,14 90,4 100,12 110,6 120,10"/></svg></div></div></div>
+      <div class="acc rv"><button class="acc-h" aria-expanded="false"><span class="acc-n en" dir="ltr">07</span>Intraday<span class="acc-x"></span></button>
+        <div class="acc-panel"><div class="acc-inner"><p>معامله درون‌روز با برنامه مشخص و بدون تصمیم هیجانی.</p><svg class="spark" viewBox="0 0 120 40"><polyline points="0,28 20,20 40,24 60,14 80,18 100,10 120,14"/></svg></div></div></div>
+      <div class="acc rv"><button class="acc-h" aria-expanded="false"><span class="acc-n en" dir="ltr">08</span>Swing Trading<span class="acc-x"></span></button>
+        <div class="acc-panel"><div class="acc-inner"><p>شکار حرکت‌های بزرگ چندروزه با صبر حرفه‌ای.</p><svg class="spark" viewBox="0 0 120 40"><polyline points="0,30 30,24 60,26 90,12 120,8"/></svg></div></div></div>
+      <div class="acc rv"><button class="acc-h" aria-expanded="false"><span class="acc-n en" dir="ltr">09</span>تحلیل فاندامنتال<span class="acc-x"></span></button>
+        <div class="acc-panel"><div class="acc-inner"><p>درک خبرها و داده‌های اقتصادی و تأثیر واقعی آن‌ها بر بازار.</p><svg class="spark" viewBox="0 0 120 40"><polyline points="0,22 20,22 40,10 60,26 80,14 100,18 120,8"/></svg></div></div></div>
+      <div class="acc rv"><button class="acc-h" aria-expanded="false"><span class="acc-n en" dir="ltr">10</span>روانشناسی معامله‌گری<span class="acc-x"></span></button>
+        <div class="acc-panel"><div class="acc-inner"><p>ساخت ذهنیت برنده و انضباط معاملاتی پایدار.</p><svg class="spark" viewBox="0 0 120 40"><polyline points="0,26 20,18 40,22 60,12 80,16 100,8 120,10"/></svg></div></div></div>
+      <div class="acc rv"><button class="acc-h" aria-expanded="false"><span class="acc-n en" dir="ltr">11</span>ساخت Strategy<span class="acc-x"></span></button>
+        <div class="acc-panel"><div class="acc-inner"><p>تبدیل تحلیل به یک سیستم قابل تست و قابل اجرا.</p><svg class="spark" viewBox="0 0 120 40"><polyline points="0,30 20,26 40,18 60,20 80,10 100,12 120,6"/></svg></div></div></div>
+      <div class="acc rv"><button class="acc-h" aria-expanded="false"><span class="acc-n en" dir="ltr">12</span>تدوین Personal Trading Plan<span class="acc-x"></span></button>
+        <div class="acc-panel"><div class="acc-inner"><p>نقشه شخصی معامله‌گری مخصوص خودت؛ از ورود تا خروج.</p><svg class="spark" viewBox="0 0 120 40"><polyline points="0,28 20,24 40,26 60,16 80,18 100,8 120,6"/></svg></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="journey" class="sec">
+  <div class="wrap wrap-sm">
+    <div class="shead">
+      <p class="s-label en rv" dir="ltr">ROADMAP</p>
+      <h2 class="rv d1">مسیر یادگیری</h2>
+    </div>
+    <div class="jrn" id="jrn">
+      <div class="jrn-item rv"><span class="jrn-n en" dir="ltr">01</span><b>شناخت بازار</b><p>درک زبان بازار و بازیگران آن.</p></div>
+      <div class="jrn-item rv"><span class="jrn-n en" dir="ltr">02</span><b>تحلیل</b><p>تکنیکال، پرایس اکشن و فاندامنتال.</p></div>
+      <div class="jrn-item rv"><span class="jrn-n en" dir="ltr">03</span><b>Strategy</b><p>ساخت سیستم معاملاتی قابل تست.</p></div>
+      <div class="jrn-item rv"><span class="jrn-n en" dir="ltr">04</span><b>Risk Management</b><p>مدیریت سرمایه و کنترل ریسک.</p></div>
+      <div class="jrn-item rv"><span class="jrn-n en" dir="ltr">05</span><b>Psychology</b><p>انضباط و کنترل احساسات.</p></div>
+      <div class="jrn-item rv"><span class="jrn-n en" dir="ltr">06</span><b>Trading Plan</b><p>پلن شخصی و معامله حرفه‌ای.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="vip" class="sec alt">
+  <div class="wrap">
+    <div class="shead">
+      <p class="s-label en rv" dir="ltr">WHY VIP</p>
+      <h2 class="rv d1">چرا VIP؟</h2>
+    </div>
+    <div class="vip-grid">
+      <div class="v-card rv"><i><svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg></i><b>استراتژی‌های پیشرفته</b></div>
+      <div class="v-card rv d1"><i><svg viewBox="0 0 24 24"><path d="M5 21V9M12 21V3M19 21v-7"/></svg></i><b>تحلیل تکنیکال حرفه‌ای</b></div>
+      <div class="v-card rv d2"><i><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8M21 21v-2a4 4 0 0 0-3-3.87"/></svg></i><b>جلسات تعاملی</b></div>
+      <div class="v-card rv d3"><i><svg viewBox="0 0 24 24"><path d="M4 13a8 8 0 0 1 16 0M4 13v4a2 2 0 0 0 2 2h1v-6H4zM20 13v4a2 2 0 0 1-2 2h-1v-6h3z"/></svg></i><b>پشتیبانی</b></div>
+      <div class="v-card rv d4"><i><svg viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L4 17v3h3l5.3-5.3a4 4 0 0 0 5.4-5.4l-2.4 2.4-2-2 2.4-2.4z"/></svg></i><b>رفع اشکال</b></div>
+      <div class="v-card rv d5"><i><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3z"/></svg></i><b>مدیریت سرمایه</b></div>
+      <div class="v-card rv d5"><i><svg viewBox="0 0 24 24"><path d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-3 4.5 4.5 0 0 1 8 3c0 6-8 11-8 11z"/></svg></i><b>روانشناسی</b></div>
+      <div class="v-card rv d5"><i><svg viewBox="0 0 24 24"><path d="M7 3h8l4 4v14H7zM15 3v4h4M10 12h6M10 16h6"/></svg></i><b>ساخت پلن معاملاتی</b></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec mid-wrap">
+  <div class="wrap">
+    <div class="mid-cta rv">
+      <h2>دوره ششم شروع شده؛ جای تو کجاست؟</h2>
+      <p>اگر برای ارتقای مهارت معاملاتی خود جدی هستی، مسیرت را از همین‌جا شروع کن.</p>
+      <a href="#register" class="btn btn-primary btn-lg">ثبت‌نام دوره ششم</a>
+    </div>
+  </div>
+</section>
+
+<section id="register" class="sec alt">
+  <div class="wrap wrap-sm reg-box">
+    <p class="s-label en rv" dir="ltr">REGISTRATION</p>
+    <h2 class="rv d1">شروع دوره ششم</h2>
+    <div class="cd rv d2" dir="ltr">
+      <div class="cd-box"><b id="cd-d">۰۰</b><span>روز</span></div>
+      <div class="cd-box"><b id="cd-h">۰۰</b><span>ساعت</span></div>
+      <div class="cd-box"><b id="cd-m">۰۰</b><span>دقیقه</span></div>
+      <div class="cd-box"><b id="cd-s">۰۰</b><span>ثانیه</span></div>
+    </div>
+    <div class="rv d3">
+      <a class="btn btn-primary btn-lg" href="https://t.me/ShoaibFXElite" target="_blank" rel="noopener">ثبت‌نام از طریق تلگرام</a>
+      <p class="reg-note">ظرفیت دوره ششم محدود است.</p>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="sec">
+  <div class="wrap wrap-sm">
+    <div class="shead">
+      <p class="s-label en rv" dir="ltr">FAQ</p>
+      <h2 class="rv d1">سوالات پرتکرار</h2>
+    </div>
+    <div class="acc-group" id="faqAcc">
+      <div class="acc rv"><button class="acc-h" aria-expanded="false">این دوره برای چه کسانی است؟<span class="acc-x"></span></button><div class="acc-panel"><div class="acc-inner"><p>برای معامله‌گران جدی و هدفمند؛ از مبتدی ساختاریافته تا حرفه‌ای که به دنبال سیستم شخصی است.</p></div></div></div>
+      <div class="acc rv"><button class="acc-h" aria-expanded="false">دوره چقدر طول می‌کشد؟<span class="acc-x"></span></button><div class="acc-panel"><div class="acc-inner"><p>۲ ماه / ۸ هفته آموزش فشرده و پیوسته.</p></div></div></div>
+      <div class="acc rv"><button class="acc-h" aria-expanded="false">چند جلسه برگزار می‌شود؟<span class="acc-x"></span></button><div class="acc-panel"><div class="acc-inner"><p>۱۶ جلسه تخصصی و تعاملی.</p></div></div></div>
+      <div class="acc rv"><button class="acc-h" aria-expanded="false">آیا دوره آنلاین است؟<span class="acc-x"></span></button><div class="acc-panel"><div class="acc-inner"><p>بله؛ کاملاً آنلاین و از هر دستگاهی قابل دسترسی است.</p></div></div></div>
+      <div class="acc rv"><button class="acc-h" aria-expanded="false">آیا جلسات تعاملی هستند؟<span class="acc-x"></span></button><div class="acc-panel"><div class="acc-inner"><p>بله؛ پرسش و پاسخ، بررسی لایو بازار و رفع اشکال در هر جلسه.</p></div></div></div>
+      <div class="acc rv"><button class="acc-h" aria-expanded="false">آیا پشتیبانی وجود دارد؟<span class="acc-x"></span></button><div class="acc-panel"><div class="acc-inner"><p>بله؛ پشتیبانی در طول دوره و رفع اشکال اختصاصی.</p></div></div></div>
+      <div class="acc rv"><button class="acc-h" aria-expanded="false">چگونه ثبت‌نام کنم؟<span class="acc-x"></span></button><div class="acc-panel"><div class="acc-inner"><p>از دکمه «ثبت‌نام دوره ششم» وارد تلگرام آکادمی شو و مراحل را تکمیل کن.</p></div></div></div>
+      <div class="acc rv"><button class="acc-h" aria-expanded="false">چگونه با آکادمی تماس بگیرم؟<span class="acc-x"></span></button><div class="acc-panel"><div class="acc-inner"><p>از طریق تلگرام @ShoaibFXElite یا اینستاگرام @shoaibfx_elite.</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="sec alt">
+  <div class="wrap">
+    <div class="shead">
+      <p class="s-label en rv" dir="ltr">CONTACT</p>
+      <h2 class="rv d1">با آکادمی در ارتباط باش</h2>
+    </div>
+    <div class="contact-grid">
+      <a class="c-card rv" href="https://t.me/ShoaibFXElite" target="_blank" rel="noopener">
+        <i><svg viewBox="0 0 24 24"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></i>
+        <b>Telegram</b><span class="en" dir="ltr">@ShoaibFXElite</span>
+      </a>
+      <a class="c-card rv d1" href="https://instagram.com/shoaibfx_elite" target="_blank" rel="noopener">
+        <i><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".8"/></svg></i>
+        <b>Instagram</b><span class="en" dir="ltr">@shoaibfx_elite</span>
+      </a>
+      <div class="c-card rv d2">
+        <i><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14 0 18-3-4-3-14.5 0-18z"/></svg></i>
+        <b>Website</b><span class="en" dir="ltr">www.shoaibfx.com</span>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap foot-in">
+    <div class="foot-brand">
+      <span class="en foot-logo">SHOAIB FX</span>
+      <span class="en foot-sub">ELITE ACADEMY</span>
+      <p>آموزش حرفه‌ای برای معامله‌گران حرفه‌ای</p>
+    </div>
+    <nav class="foot-links" aria-label="لینک‌های پاورقی">
+      <a href="#home">خانه</a><a href="#course">دوره ششم</a><a href="#curriculum">سرفصل‌ها</a><a href="#about">درباره استاد</a><a href="#contact">تماس</a>
+    </nav>
+    <p class="copy en" dir="ltr">© 2026 Shoaib FX Elite Academy</p>
+  </div>
+</footer>
+
+<div class="fab-wrap" id="fabWrap">
+  <div class="fab-menu">
+    <a href="https://t.me/ShoaibFXElite" target="_blank" rel="noopener" aria-label="تلگرام"><svg viewBox="0 0 24 24"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a>
+    <a href="https://instagram.com/shoaibfx_elite" target="_blank" rel="noopener" aria-label="اینستاگرام"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg></a>
+    <a href="https://www.shoaibfx.com" target="_blank" rel="noopener" aria-label="وب‌سایت"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/></svg></a>
+  </div>
+  <button id="fab" aria-label="راه‌های ارتباطی" aria-expanded="false"><span></span><span></span></button>
+</div>
+
+<!-- ═══════════ JS (در CodePen: بخش JS) ═══════════ -->
+<script>
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const toFa=v=>String(v).replace(/\d/g,d=>'۰۱۲۳۴۵۶۷۸۹'[d]);
+const R=(a,b)=>a+Math.random()*(b-a);
+const touch=matchMedia('(hover:none)').matches;
+
+/* 📅 تاریخ شروع دوره ششم — این‌جا تغییر بده */
+const COURSE_START=new Date('2026-09-20T20:00:00');
+
+addEventListener('load',()=>setTimeout(()=>{$('#preloader').classList.add('hide');document.body.classList.add('loaded')},700));
+
+const nav=$('#navbar');
+addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>14),{passive:true});
+$('#burger').addEventListener('click',e=>{const o=document.body.classList.toggle('menu-open');e.currentTarget.setAttribute('aria-expanded',o)});
+$$('.nav-links a').forEach(a=>a.addEventListener('click',()=>document.body.classList.remove('menu-open')));
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
+$$('.rv').forEach(el=>io.observe(el));
+const ioN=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;ioN.unobserve(e.target);
+  const n=+e.target.dataset.n,t0=performance.now();
+  const tick=t=>{const p=Math.min((t-t0)/1300,1);e.target.textContent=toFa(Math.round(n*(1-Math.pow(1-p,3))));if(p<1)requestAnimationFrame(tick)};
+  requestAnimationFrame(tick);}),{threshold:.6});
+$$('.num').forEach(el=>ioN.observe(el));
+
+$$('.acc-group').forEach(g=>g.querySelectorAll('.acc-h').forEach(h=>h.addEventListener('click',()=>{
+  const a=h.parentElement,open=a.classList.contains('open');
+  g.querySelectorAll('.acc.open').forEach(o=>{o.classList.remove('open');o.querySelector('.acc-h').setAttribute('aria-expanded','false')});
+  if(!open){a.classList.add('open');h.setAttribute('aria-expanded','true')}
+})));
+
+const cd={d:$('#cd-d'),h:$('#cd-h'),m:$('#cd-m'),s:$('#cd-s')};
+const p2=v=>toFa(String(v).padStart(2,'0'));
+setInterval(()=>{let df=COURSE_START-Date.now();if(df<0)df=0;
+  cd.d.textContent=p2(Math.floor(df/864e5));cd.h.textContent=p2(Math.floor(df/36e5)%24);
+  cd.m.textContent=p2(Math.floor(df/6e4)%60);cd.s.textContent=p2(Math.floor(df/1e3)%60);},1000);
+
+const jrn=$('#jrn');
+addEventListener('scroll',()=>{if(!jrn)return;const r=jrn.getBoundingClientRect();
+  const p=Math.min(Math.max((innerHeight*.85-r.top)/r.height,0),1);jrn.style.setProperty('--p',p)},{passive:true});
+
+$('#fab').addEventListener('click',e=>{const o=$('#fabWrap').classList.toggle('open');e.currentTarget.setAttribute('aria-expanded',o)});
+
+if(!touch){const cg=$('#cg'),hm=$('#heroMedia');let mx=innerWidth/2,my=innerHeight/2,cx=mx,cy=my;
+  addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;
+    if(hm){const dx=(e.clientX-innerWidth/2)/innerWidth,dy=(e.clientY-innerHeight/2)/innerHeight;
+      hm.style.transform=`translate3d(${dx*-5}px,${dy*-5}px,0)`;}});
+  (function loop(){cx+=(mx-cx)*.08;cy+=(my-cy)*.08;cg.style.left=cx+'px';cg.style.top=cy+'px';requestAnimationFrame(loop)})();}
+
+const pc=$('#bg-fx'),px=pc.getContext('2d');let P=[];
+function pSeed(){pc.width=innerWidth;pc.height=innerHeight;
+  P=Array.from({length:innerWidth<640?16:42},()=>({x:R(0,pc.width),y:R(0,pc.height),r:R(.6,1.7),s:R(.06,.3),a:R(.08,.28)}));}
+pSeed();
+
+const hc=$('#chart'),hx=hc.getContext('2d');let candles=[],off=0,heroOn=true,CW;
+function hSeed(){const dpr=devicePixelRatio||1;hc.width=hc.offsetWidth*dpr;hc.height=hc.offsetHeight*dpr;
+  CW=hc.width/58;let p=hc.height*.5;candles=[];
+  for(let i=0;i<64;i++){const o=p,c=o+R(-1,1)*hc.height*.045;
+    candles.push({o,c,h:Math.max(o,c)+R(0,hc.height*.02),l:Math.min(o,c)-R(0,hc.height*.02)});p=c;}}
+hSeed();
+new IntersectionObserver(e=>heroOn=e[0].isIntersecting).observe($('.hero'));
+
+(function draw(){
+  px.clearRect(0,0,pc.width,pc.height);
+  P.forEach(p=>{p.y-=p.s;if(p.y<-4){p.y=pc.height+4;p.x=R(0,pc.width)}
+    px.beginPath();px.arc(p.x,p.y,p.r,0,7);px.fillStyle=`rgba(127,168,255,${p.a})`;px.fill();});
+  if(heroOn&&!document.hidden){hx.clearRect(0,0,hc.width,hc.height);
+    hx.strokeStyle='rgba(127,168,255,.07)';hx.lineWidth=1;
+    for(let i=1;i<5;i++){hx.beginPath();hx.moveTo(0,hc.height*i/5);hx.lineTo(hc.width,hc.height*i/5);hx.stroke();}
+    candles.forEach((c,i)=>{const x=i*CW-off;if(x<-CW)return;const up=c.c>=c.o;
+      hx.strokeStyle=hx.fillStyle=up?'rgba(110,168,255,.75)':'rgba(224,112,138,.65)';
+      hx.beginPath();hx.moveTo(x+CW*.4,c.h);hx.lineTo(x+CW*.4,c.l);hx.stroke();
+      hx.fillRect(x+CW*.15,Math.min(c.o,c.c),CW*.7,Math.max(Math.abs(c.o-c.c),2));});
+    off+=.5;if(off>=CW){off-=CW;const last=candles[candles.length-1].c,o=last,c=o+R(-1,1)*hc.height*.045;
+      candles.push({o,c,h:Math.max(o,c)+R(0,hc.height*.02),l:Math.min(o,c)-R(0,hc.height*.02)});candles.shift();}}
+  requestAnimationFrame(draw);
+})();
+addEventListener('resize',()=>{pSeed();hSeed()});
+</script>
+</body>
+</html>
